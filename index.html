@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Task Management</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Student Task Management</h1>
+
+      <!-- Form -->
+      <form id="studentForm">
+        <input type="text" id="studentName" placeholder="Student Name" />
+
+        <input type="text" id="subject" placeholder="Subject" />
+
+        <input type="number" id="marks" placeholder="Marks" min="0" max="100" />
+
+        <button type="submit" class="add-btn">
+          <i data-lucide="plus" width="15" height="15"></i>Add Student
+        </button>
+      </form>
+
+      <!-- Success Message -->
+      <p id="message"></p>
+
+      <div class="actions">
+        <div class="left-actions">
+          <button id="averageBtn">
+            <i data-lucide="calculator" width="20" height="20"></i>Calculate Average
+          </button>
+          <span id="averageResult">Average: --</span>
+        </div>
+
+        <div class="right-actions">
+          <input type="text" id="removeName" placeholder="Enter student name" />
+          <button id="removeBtn">
+            <i data-lucide="trash-2" width="15" height="15"></i>Remove Student
+          </button>
+        </div>
+      </div>
+
+      <!-- Student Table -->
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Marks</th>
+            <th>Result</th>
+          </tr>
+        </thead>
+
+        <tbody id="studentTableBody"></tbody>
+      </table>
+    </div>
+
+    <script src="js/students.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,141 @@
+:root {
+    --bg: #fff;
+    --fg: #09090b;
+    --muted: #f4f4f5;
+    --border: #e4e4e7;
+    --radius: 0.5rem;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background: #fafafa;
+    color: var(--fg);
+    padding: 1.5rem 1rem;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: var(--bg);
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+h1 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+form#studentForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+input {
+    flex: 1;
+    min-width: 120px;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    outline: none;
+}
+
+button {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--fg);
+    color: #fff;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    background: var(--fg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#averageBtn {
+    background: var(--muted);
+    color: var(--fg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#removeBtn {
+    background: #ef4444;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+}
+
+#message {
+    color: #16a34a;
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 0.75rem 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 1rem;
+}
+
+.left-actions,
+.right-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+th,
+td {
+    padding: 0.5rem;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+}
+
+tr.fail {
+    background: #fef2f2;
+    color: #991b1b;
+}
+
+tr.pass {
+    background: #f0fdf4;
+    color: #166534;
+}
+
+@media (max-width: 500px) {
+
+    form#studentForm,
+    .actions,
+    .left-actions,
+    .right-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
